@@ -1,0 +1,4 @@
+record_a,record_b,document_a,document_b,relation,jaccard
+rec_d00452480d62,rec_84f752cf5bd5,doc_77fec344dc1e,doc_77fec344dc1e,EXACT,1.000
+rec_d00452480d62,rec_d6cb927d4e6e,doc_77fec344dc1e,doc_646c67a923d6,NEAR,0.818
+rec_84f752cf5bd5,rec_d6cb927d4e6e,doc_77fec344dc1e,doc_646c67a923d6,NEAR,0.818
