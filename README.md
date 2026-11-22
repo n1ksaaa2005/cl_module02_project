@@ -243,4 +243,4 @@ run_manifest.json:
 
 Манифест не подтверждает качество или репрезентативность корпуса.
 
-Git: 3 коммита (git log --oneline): эталонный запуск и тесты → .gitignore → финальное заполнение README.
+Git: 4 коммита (git log --oneline): эталонный запуск и тесты → .gitignore → финальное заполнение README → добавление run_manifest.json.
