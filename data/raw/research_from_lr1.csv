@@ -1,11 +1,25 @@
 record_key,source_key,source_name,license,genre,date,text
-h001,src1,ЛР1,CC0,news,2026-01-01,"Кошка, кошка и кот."
-h002,src1,ЛР1,CC0,news,2026-01-01,Слово слово СЛОВО.
-h003,src1,ЛР1,CC0,news,2026-01-01,Научно-исследовательский проект начался.
-h004,src2,ЛР1,CC0,blog,2026-01-02,NLP работает с текстом и числами 2026.
-h005,src2,ЛР1,CC0,blog,2026-01-02,Лишние пробелы между словами.
-h006,src3,ЛР1,CC0,science,2026-01-03,Поезд Москва-Рига отправился.
-h007,src3,ЛР1,CC0,science,2026-01-03,E-mail и email записаны по-разному.
-h008,src3,ЛР1,CC0,science,2026-01-03,Елка и елка — разные строки до нормализации.
-h009,src4,ЛР1,CC0,notes,2026-01-04,Чат-бот ответил пользователю.
-h010,src4,ЛР1,CC0,notes,2026-01-04,Санкт-Петербург находится на северо-западе России.
+h001,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,"Кошка, кошка и кот."
+h002,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,Слово слово СЛОВО.
+h004,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,Научно-исследовательский проект начался.
+h005,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,NLP работает с текстом 🙂 и числами 2026.
+h006,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,   Лишние    пробелы   между словами.  
+h007,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,...?!
+h008,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,Поезд Москва—Рига отправился.
+h009,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,E-mail и email записаны по-разному.
+h010,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,Ёлка и елка — разные строки до нормализации.
+h011,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,A/B тест — это не слово с дефисом.
+h012,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,Съешь ещё этих мягких французских булок.
+h013,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,И и и: односимвольные токены.
+h014,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,Версия v2.1 вышла 29.09.2026.
+h015,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,Чат-бот ответил пользователю.
+h016,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,Санкт-Петербург находится на северо-западе России.
+h017,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,Текст с несколькими знаками!!!
+h018,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,"Текст
+с переводом строки."
+h019,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,таб	и пробел обрабатываются по-разному.
+h020,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,Смешанный LatinРусскийToken.
+h021,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,№ 42 — номер примера.
+h022,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,мама-мыла-раму — искусственный пример.
+h023,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,"COVID-19 и GPT-5.6 содержат буквы, цифры и дефисы."
+h024,lr1-homework,homework_texts.csv (ЛР1),UNKNOWN,synthetic_tokenization_examples,UNKNOWN,Конец примера.

@@ -1,0 +1,22 @@
+{
+  "module": "CL_MODULE_02",
+  "dataset_version": "module02_synthetic_v1",
+  "auditor_version": "corpus_auditor_v1",
+  "near_duplicate_threshold": 0.8,
+  "run_id": "19fdd2cbcc6f5519",
+  "input_sha256": "2965ca2973d58308e742c2151a10f92ff9cbbb2d407a2ac3205809a55a2416ce",
+  "raw_files_sha256": {
+    "annotation_a.csv": "42b0c8573f347f8a0c2b640e6d1c693cc0f4198cf3b23dedac0d9b6368d2e1cd",
+    "annotation_b.csv": "9217e086c78ff0f26d593d96262c26f5cb4db6623509570149320a0ed471a55e",
+    "corpus_source.csv": "2965ca2973d58308e742c2151a10f92ff9cbbb2d407a2ac3205809a55a2416ce",
+    "research_from_lr1.csv": "337fb82d0d6400e39ffa99825273593ded1a49bb9c6f1882196d231fc2cf4306",
+    "transfer_corpus.csv": "1d3b5888f08961f364b9fcb9d306f6a9794a3c1224def93a7fd49d284d1317bb"
+  },
+  "raw_tree_sha256": "37ae1ae6227eec51511d9501005378b8c036a8f1fbdf8a28a3ce19a10d4a891d",
+  "jigsaw_input_sha256": "10336aedf192a97300640c0dda05595b3796c91126a779782e33586001f58fc6",
+  "code_sha256": "faf0c03d6c674f7ac0155591d0ef8d611b75cee4076d11f4ac6a52a62342c9d6",
+  "tests_sha256": "1d3eadfef85c29e822ac665a3f5d4eeedd5a610ea99a6fa450e01f033ebf0bc7",
+  "outputs_sha256": "a9f00ce4ef8f720df2ab90461902e10f57fa7cb7aadf2493baea27db46379612",
+  "python_version": "3.13.14",
+  "platform": "Windows-11-10.0.26200-SP0"
+}
