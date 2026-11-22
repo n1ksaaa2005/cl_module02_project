@@ -142,7 +142,7 @@ tests/test_student_edge_cases.py:
 - test_threshold_boundaries — пороги 0 и 1 допустимы, −0.01 и 1.01 вызывают ValueError;
 - test_token_vs_regex_on_yazykovoy — «Языковой»: токенный поиск 0, regex 1.
 
-Итог запуска `python -m unittest discover -s tests -v`: Ran [число] tests … OK.
+Итог запуска `python -m unittest discover -s tests -v`: Ran 30 tests … OK.
 Стартовый файл tests/test_corpus_auditor.py и src/corpus_auditor.py не изменялись.
 
 ## 9. Ограничения
@@ -236,4 +236,4 @@ run_manifest.json:
 
 Манифест не подтверждает качество или репрезентативность корпуса.
 
-Git: [число] коммитов (git log) / [или согласованная с преподавателем замена].
+Git: 3 коммита (git log --oneline): эталонный запуск и тесты → .gitignore → финальное заполнение README.
