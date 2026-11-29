@@ -1,0 +1,8 @@
+record_key,source_key,family_id,denominator,split_hits,keep_hits,privacy_risk
+mdn-http,mdn,fam_5eca2fadbfef,133,0,0,NO
+mdn-dns,mdn,fam_08346c0b7a97,117,0,4,NO
+mdn-url,mdn,fam_72b520e07d7d,81,0,1,NO
+mdn-html,mdn,fam_a4e7ffd80908,213,0,1,NO
+doka-network,doka,fam_0859acd27ebd,1152,0,17,NO
+doka-url,doka,fam_80337611a778,593,0,3,NO
+doka-html,doka,fam_df378cc4263a,452,0,0,NO

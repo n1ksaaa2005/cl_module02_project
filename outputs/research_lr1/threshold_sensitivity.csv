@@ -1,0 +1,4 @@
+threshold,document_families,exact_relations,near_relations
+0.70,7,0,0
+0.80,7,0,0
+0.90,7,0,0
