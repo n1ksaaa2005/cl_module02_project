@@ -1,0 +1,39 @@
+name: Laboratory 2 Verification
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify LR1 source extraction
+        run: node research/reproduce_pilot.mjs
+      - name: Run tests and regenerate reports
+        run: python scripts/reproduce.py --write
+      - name: Check committed results
+        run: git diff --exit-code -- outputs
+      - name: Repeat verification without writing
+        run: python scripts/reproduce.py
+      - name: Preserve verification artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: laboratory-2-results
+          path: |
+            outputs/
+            run_manifest.json
