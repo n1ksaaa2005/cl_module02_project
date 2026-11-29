@@ -1,0 +1,4 @@
+record_key,source_key,source_name,license,genre,date,text
+extra-1,extra,Учебный пример,TEACHING_ONLY,synthetic,2026-11-29,Чат-бот проверяет текст.
+extra-2,extra,Учебный пример,TEACHING_ONLY,synthetic,2026-11-29,  чат-бот   проверяет текст.  
+extra-3,extra,Учебный пример,TEACHING_ONLY,synthetic,2026-11-29,Текст проверяет чат-бот.

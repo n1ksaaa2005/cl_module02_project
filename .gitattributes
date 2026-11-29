@@ -1,0 +1,5 @@
+*.csv -text
+*.py -text
+*.json -text
+*.txt -text
+research/raw/*.md -text
